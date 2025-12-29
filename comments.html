@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Comments & Reflections | Eng. Amiim Tumwekwase</title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Comments & Reflections</h1>
+    <p class="tagline">
+      Your thoughts, feedback, and ideas matter
+    </p>
+    <p class="subtitle">
+      Rwamwanja Students Association AGM – 2025
+    </p>
+
+    <!-- Back link -->
+    <a href="index.html" class="back-link">← Back to Home</a>
+  </div>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main>
+
+  <!-- ===== INTRO ===== -->
+  <section class="card animate">
+    <h2>Why This Page</h2>
+    <p>
+      This space allows students, leaders, and guests
+      to share reflections after the AGM presentation.
+    </p>
+    <p>
+      Your comment may inspire another student
+      or help improve future opportunities.
+    </p>
+  </section>
+
+  <!-- ===== COMMENT FORM ===== -->
+  <section class="card animate">
+    <h2>💬 Leave a Comment</h2>
+
+    <input type="text" id="name" placeholder="Your name">
+    <textarea id="comment" placeholder="Write your comment or reflection..."></textarea>
+
+    <button onclick="addComment()">Post Comment</button>
+
+    <p class="small">
+      Note: Comments are saved on your device.
+    </p>
+  </section>
+
+  <!-- ===== COMMENTS DISPLAY ===== -->
+  <section class="card animate">
+    <h2>📖 Shared Reflections</h2>
+    <div id="comments"></div>
+  </section>
+
+  <!-- ===== SHARE ===== -->
+  <section class="card animate">
+    <h2>🔗 Share This Page</h2>
+    <p>
+      Help other students access this platform
+      by sharing the link below.
+    </p>
+
+    <button onclick="shareWhatsApp()">WhatsApp</button>
+    <button onclick="shareFacebook()">Facebook</button>
+    <button onclick="copyLink()">Copy Link</button>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p><strong>Contact:</strong> 0786598658</p>
+  <p>© 2025 Eng. Amiim Tumwekwase</p>
+  <p>Innovation • Education • Community</p>
+</footer>
+
+<!-- Shared JS -->
+<script src="script.js"></script>
+</body>
+</html>
